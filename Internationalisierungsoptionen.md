@@ -1,0 +1,1 @@
+![Internationalisierungsoptionen](https://github.com/Wolf2000Pi/Wiki/blob/master/wolf2000-tools2.1.JPG)
