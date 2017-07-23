@@ -1,1 +1,1 @@
-![Erweiterte Optionen](Wiki / wolf2000-tools3.1.JPG )
+![Erweiterte Optionen](https://github.com/Wolf2000Pi/Wiki/blob/master/wolf2000-tools3.1.JPG)
